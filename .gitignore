@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/*.parquet
+data/*.csv
+models/*.json
+.ipynb_checkpoints/
